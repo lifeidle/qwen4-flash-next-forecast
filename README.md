@@ -1,14 +1,14 @@
 # Qwen4 Flash / Flash-Next Forecast
 
 > 追踪 **Qwen4 Flash**（Qwen3.8-Flash-Next 的正代后继）的最新公开线索与预期表现 · 权重 / API 上线后切换为实测
-> 当前阶段：**观察期** · 更新：2026-12-07 · [English](./README_EN.md) · [Qwen3.8-Flash-Next 实测档案](./docs/qwen3.8-flash-next-benchmark-archive.md) · [旧版主页](./index.html)
+> 当前阶段：**观察期** · 更新：2026-12-07 · [English](./README_EN.md) · [Qwen3.8-Flash-Next 实测档案](./archive/docs/qwen3.8-flash-next-benchmark-archive.md) · [旧版主页](./archive/index.html)
 
 ---
 
 ## 🔴 最新消息（倒序 · 最新在最上）
 
-![最新消息网格 · 浅色](./assets/qwen4-news-grid.svg#gh-light-mode-only)
-![最新消息网格 · 深色](./assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
+![最新消息网格 · 浅色](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
+![最新消息网格 · 深色](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
 **当前判断（12-07）**：Qwen4 Flash **已官宣但尚未开放**——没有独立 model ID、权重、价格或参数表。家族已经落地 Max（API）与 35B-A3B（开源权重），Flash 是下一档值得盯的发布窗口。
 
@@ -33,8 +33,8 @@
 
 ## 📊 规格预期：上代 vs Qwen4 Flash
 
-![规格对比 · 浅色](./assets/qwen4-spec-compare.svg#gh-light-mode-only)
-![规格对比 · 深色](./assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
+![规格对比 · 浅色](./archive/assets/qwen4-spec-compare.svg#gh-light-mode-only)
+![规格对比 · 深色](./archive/assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
 
 🟢 上代规格来自 Qwen 官方博客；🟡 架构预期来自「Flash-Next 是 Qwen4 架构预览」这一官方定位与已发布型号；⚫ 参数 / 激活量 / 价格 / 日期目前**官方完全空白**，本仓库不做数字猜测。
 
@@ -42,8 +42,8 @@
 
 ## 🧭 家族线路图：Flash 在哪一格
 
-![四档产品线 · 浅色](./assets/qwen4-family-lineup.svg#gh-light-mode-only)
-![四档产品线 · 深色](./assets/qwen4-family-lineup-dark.svg#gh-dark-mode-only)
+![四档产品线 · 浅色](./archive/assets/qwen4-family-lineup.svg#gh-light-mode-only)
+![四档产品线 · 深色](./archive/assets/qwen4-family-lineup-dark.svg#gh-dark-mode-only)
 
 **关键区分**：12-03 开源的 `Qwen4-35B-A3B` 是 Qwen4 第一个开放权重的型号，但它是 35B-A3B 档，**不是 Flash 档**；Flash 仍无独立模型卡。
 
@@ -51,24 +51,24 @@
 
 ## 📈 发布进度
 
-![进度时间线 · 浅色](./assets/qwen4-timeline-bar.svg#gh-light-mode-only)
-![进度时间线 · 深色](./assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
+![进度时间线 · 浅色](./archive/assets/qwen4-timeline-bar.svg#gh-light-mode-only)
+![进度时间线 · 深色](./archive/assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
 
 ---
 
 ## 💾 本地部署账本
 
-![显存账本 · 浅色](./assets/qwen4-vram-ledger.svg#gh-light-mode-only)
-![显存账本 · 深色](./assets/qwen4-vram-ledger-dark.svg#gh-dark-mode-only)
+![显存账本 · 浅色](./archive/assets/qwen4-vram-ledger.svg#gh-light-mode-only)
+![显存账本 · 深色](./archive/assets/qwen4-vram-ledger-dark.svg#gh-dark-mode-only)
 
-上代 Qwen3.8-Flash-Next 已在 **RTX 5090 Laptop 24GB + 63.4GB RAM** 上实测跑通：IQ1_S 双路每路 104.8 tok/s，专家常驻显存 15.9 GiB、锁页内存 15.2 GiB、SSD 专家读取为 0。新 Flash 的参数与 n-gram 规模未公布，**这张账要等权重发布后重算**；历史数字全部保留在[实测档案](./docs/qwen3.8-flash-next-benchmark-archive.md)。
+上代 Qwen3.8-Flash-Next 已在 **RTX 5090 Laptop 24GB + 63.4GB RAM** 上实测跑通：IQ1_S 双路每路 104.8 tok/s，专家常驻显存 15.9 GiB、锁页内存 15.2 GiB、SSD 专家读取为 0。新 Flash 的参数与 n-gram 规模未公布，**这张账要等权重发布后重算**；历史数字全部保留在[实测档案](./archive/docs/qwen3.8-flash-next-benchmark-archive.md)。
 
 ---
 
 ## ⚔️ 基准对照：架构预览已经交棒
 
-![基准对照 · 浅色](./assets/qwen4-bench-duel.svg#gh-light-mode-only)
-![基准对照 · 深色](./assets/qwen4-bench-duel-dark.svg#gh-dark-mode-only)
+![基准对照 · 浅色](./archive/assets/qwen4-bench-duel.svg#gh-light-mode-only)
+![基准对照 · 深色](./archive/assets/qwen4-bench-duel-dark.svg#gh-dark-mode-only)
 
 厂商公布数据：35B-A3B 在 12 项核心评测中反超 125B / 6B 激活的 Flash-Next 共 6 项。这是**厂商自报基准**，不是本机实测；可用于判断「小激活量」路线的演进方向，不可直接换算为本地 tok/s。
 
@@ -76,8 +76,8 @@
 
 ## 🧪 证据分级
 
-![证据分级 · 浅色](./assets/qwen4-evidence-tiers.svg#gh-light-mode-only)
-![证据分级 · 深色](./assets/qwen4-evidence-tiers-dark.svg#gh-dark-mode-only)
+![证据分级 · 浅色](./archive/assets/qwen4-evidence-tiers.svg#gh-light-mode-only)
+![证据分级 · 深色](./archive/assets/qwen4-evidence-tiers-dark.svg#gh-dark-mode-only)
 
 ---
 
@@ -97,9 +97,9 @@
 
 ## 📚 文档
 
-- [证据日志](./docs/qwen4-evidence-log.md) · [规格推导](./docs/qwen4-spec-expectations.md)
-- [Qwen3.8-Flash-Next 实测档案](./docs/qwen3.8-flash-next-benchmark-archive.md)（原仓库 5090 实测全文，数据原样保留）· [English](./docs/qwen3.8-flash-next-benchmark-archive.en.md)
-- [完整迭代史（2026-09 → 11）](./docs/history-legacy.md) · [原始结果数据](./results/README.md)
+- [证据日志](./archive/docs/qwen4-evidence-log.md) · [规格推导](./archive/docs/qwen4-spec-expectations.md)
+- [Qwen3.8-Flash-Next 实测档案](./archive/docs/qwen3.8-flash-next-benchmark-archive.md)（原仓库 5090 实测全文，数据原样保留）· [English](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md)
+- [完整迭代史（2026-09 → 11）](./archive/docs/history-legacy.md) · [原始结果数据](./archive/results/README.md)
 
 ---
 

@@ -1,14 +1,14 @@
 # Qwen4 Flash / Flash-Next Forecast
 
 > Tracking public clues and expected specs of **Qwen4 Flash**, the successor to Qwen3.8-Flash-Next · switching to hands-on benchmarks once weights drop
-> Stage: **watching** · Updated 2026-12-07 · [中文版](./README.md) · [Qwen3.8-Flash-Next benchmark archive](./docs/qwen3.8-flash-next-benchmark-archive.en.md) · [Legacy homepage](./index.html)
+> Stage: **watching** · Updated 2026-12-07 · [中文版](./README.md) · [Qwen3.8-Flash-Next benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md) · [Legacy homepage](./archive/index.html)
 
 ---
 
 ## 🔴 Latest news (newest first)
 
-![News grid light](./assets/qwen4-news-grid.svg#gh-light-mode-only)
-![News grid dark](./assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
+![News grid light](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
+![News grid dark](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
 **Current assessment (Dec 7)**: Qwen4 Flash is **announced but not available** — no model ID, weights, pricing or spec sheet. The family has already shipped Max (API-only) and 35B-A3B (open weights); Flash is the next release window worth watching.
 
@@ -33,8 +33,8 @@
 
 ## 📊 Expected specs: previous vs Qwen4 Flash
 
-![Specs light](./assets/qwen4-spec-compare.svg#gh-light-mode-only)
-![Specs dark](./assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
+![Specs light](./archive/assets/qwen4-spec-compare.svg#gh-light-mode-only)
+![Specs dark](./archive/assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
 
 🟢 Previous-gen specs come from Qwen's official blog; 🟡 architectural expectations follow the official "Flash-Next is a Qwen4 architecture preview" framing; ⚫ parameter count, activation, price and dates are **officially blank** — no number guessing here.
 
@@ -42,8 +42,8 @@
 
 ## 🧭 Family lineup: where Flash sits
 
-![Lineup light](./assets/qwen4-family-lineup.svg#gh-light-mode-only)
-![Lineup dark](./assets/qwen4-family-lineup-dark.svg#gh-dark-mode-only)
+![Lineup light](./archive/assets/qwen4-family-lineup.svg#gh-light-mode-only)
+![Lineup dark](./archive/assets/qwen4-family-lineup-dark.svg#gh-dark-mode-only)
 
 **Important**: `Qwen4-35B-A3B`, open-sourced on Dec 3, is the first open-weight Qwen4 model — but it is the 35B-A3B tier, **not Flash**. Flash still has no official model card.
 
@@ -51,24 +51,24 @@
 
 ## 📈 Release progress
 
-![Timeline light](./assets/qwen4-timeline-bar.svg#gh-light-mode-only)
-![Timeline dark](./assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
+![Timeline light](./archive/assets/qwen4-timeline-bar.svg#gh-light-mode-only)
+![Timeline dark](./archive/assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
 
 ---
 
 ## 💾 Local deployment ledger
 
-![VRAM light](./assets/qwen4-vram-ledger.svg#gh-light-mode-only)
-![VRAM dark](./assets/qwen4-vram-ledger-dark.svg#gh-dark-mode-only)
+![VRAM light](./archive/assets/qwen4-vram-ledger.svg#gh-light-mode-only)
+![VRAM dark](./archive/assets/qwen4-vram-ledger-dark.svg#gh-dark-mode-only)
 
-The previous Qwen3.8-Flash-Next was measured on an **RTX 5090 Laptop 24GB + 63.4GB RAM**: IQ1_S dual lane at 104.8 tok/s each, 15.9 GiB expert cache in VRAM, 15.2 GiB pinned RAM and zero SSD expert reads. New Flash specs are unknown — **this ledger must be recomputed when weights land**. All historical numbers remain in the [benchmark archive](./docs/qwen3.8-flash-next-benchmark-archive.en.md).
+The previous Qwen3.8-Flash-Next was measured on an **RTX 5090 Laptop 24GB + 63.4GB RAM**: IQ1_S dual lane at 104.8 tok/s each, 15.9 GiB expert cache in VRAM, 15.2 GiB pinned RAM and zero SSD expert reads. New Flash specs are unknown — **this ledger must be recomputed when weights land**. All historical numbers remain in the [benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md).
 
 ---
 
 ## ⚔️ Benchmark handover
 
-![Bench light](./assets/qwen4-bench-duel.svg#gh-light-mode-only)
-![Bench dark](./assets/qwen4-bench-duel-dark.svg#gh-dark-mode-only)
+![Bench light](./archive/assets/qwen4-bench-duel.svg#gh-light-mode-only)
+![Bench dark](./archive/assets/qwen4-bench-duel-dark.svg#gh-dark-mode-only)
 
 Vendor-reported results: 35B-A3B beats the 125B / 6B-active Flash-Next on 6 of 12 core benchmarks. These are **vendor numbers**, not local measurements — useful for the direction of the low-activation design, not convertible to local tok/s.
 
@@ -76,8 +76,8 @@ Vendor-reported results: 35B-A3B beats the 125B / 6B-active Flash-Next on 6 of 1
 
 ## 🧪 Evidence tiers
 
-![Evidence light](./assets/qwen4-evidence-tiers.svg#gh-light-mode-only)
-![Evidence dark](./assets/qwen4-evidence-tiers-dark.svg#gh-dark-mode-only)
+![Evidence light](./archive/assets/qwen4-evidence-tiers.svg#gh-light-mode-only)
+![Evidence dark](./archive/assets/qwen4-evidence-tiers-dark.svg#gh-dark-mode-only)
 
 ---
 
@@ -97,9 +97,9 @@ Vendor-reported results: 35B-A3B beats the 125B / 6B-active Flash-Next on 6 of 1
 
 ## 📚 Docs
 
-- [Evidence log](./docs/qwen4-evidence-log.md) · [Spec derivation](./docs/qwen4-spec-expectations.md)
-- [Qwen3.8-Flash-Next benchmark archive](./docs/qwen3.8-flash-next-benchmark-archive.en.md) (full original 5090 measurements) · [中文](./docs/qwen3.8-flash-next-benchmark-archive.md)
-- [Full iteration history (Sep–Nov 2026)](./docs/history-legacy.md) · [Raw results](./results/README.md)
+- [Evidence log](./archive/docs/qwen4-evidence-log.md) · [Spec derivation](./archive/docs/qwen4-spec-expectations.md)
+- [Qwen3.8-Flash-Next benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md) (full original 5090 measurements) · [中文](./archive/docs/qwen3.8-flash-next-benchmark-archive.md)
+- [Full iteration history (Sep–Nov 2026)](./archive/docs/history-legacy.md) · [Raw results](./archive/results/README.md)
 
 ---
 

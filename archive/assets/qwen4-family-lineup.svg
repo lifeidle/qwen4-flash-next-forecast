@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1000 320" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Qwen4 四档产品线</title>
+<desc>Qwen4 四档产品线 · 上线状态</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.ttl{fill:#3C3C3A;font-size:15px;font-weight:600}
+.txt{fill:#2C2C2A;font-size:11px}
+.sub{fill:#6B6B66;font-size:10px}
+.hd{fill:#FFFFFF;font-size:11px;font-weight:600}
+.sm{fill:#6B6B66;font-size:9px}
+.b{fill:#2C2C2A;font-size:11px;font-weight:600}
+</style>
+<rect width="1000" height="320" fill="#FFFFFF"/>
+<text x="24" y="26" class="ttl">Qwen4 四档产品线</text>
+<rect x="24" y="44" width="230" height="190" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="24" y="44" width="230" height="28" rx="6" fill="#1D9E75"/><text x="36" y="63" class="hd" text-anchor="start" >Qwen4-Max</text><text x="36" y="94" class="b" text-anchor="start" >已发布 · 11-16</text><text x="36" y="120" class="sub" text-anchor="start" >2.4T 总参 / 71B 激活</text><text x="36" y="142" class="sub" text-anchor="start" >1M 上下文 · QSA</text><text x="36" y="164" class="sub" text-anchor="start" >仅 API，无权重</text><rect x="270" y="44" width="230" height="190" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/><rect x="270" y="44" width="230" height="28" rx="6" fill="#BA7517"/><text x="282" y="63" class="hd" text-anchor="start" >Qwen4-Flash</text><text x="282" y="94" class="b" text-anchor="start" >官宣 · 未开放</text><text x="282" y="120" class="sub" text-anchor="start" >高速低延迟档</text><text x="282" y="142" class="sub" text-anchor="start" >无 model ID / 价格</text><text x="282" y="164" class="sub" text-anchor="start" >本仓库追踪主角</text><rect x="516" y="44" width="230" height="190" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/><rect x="516" y="44" width="230" height="28" rx="6" fill="#888780"/><text x="528" y="63" class="hd" text-anchor="start" >Qwen4-Plus</text><text x="528" y="94" class="b" text-anchor="start" >官宣 · 未开放</text><text x="528" y="120" class="sub" text-anchor="start" >均衡档位</text><text x="528" y="142" class="sub" text-anchor="start" >规格完全空白</text><text x="528" y="164" class="sub" text-anchor="start" >无时间表</text><rect x="762" y="44" width="230" height="190" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/><rect x="762" y="44" width="230" height="28" rx="6" fill="#BA7517"/><text x="774" y="63" class="hd" text-anchor="start" >Qwen4-27B</text><text x="774" y="94" class="b" text-anchor="start" >开源档预告</text><text x="774" y="120" class="sub" text-anchor="start" >9-22 列入四档</text><text x="774" y="142" class="sub" text-anchor="start" >35B-A3B 先行开源</text><text x="774" y="164" class="sub" text-anchor="start" >27B 权重仍未发布</text><rect x="24" y="250" width="952" height="34" rx="6" fill="#F7F7F5" stroke="#D8D8D3" stroke-width="0.5"/><text x="36" y="271" class="txt" text-anchor="start" >发布顺序（已发生）：架构预览 08-26 → 四档官宣 09-22 → Max 11-16 → 首个开源权重 35B-A3B 12-03 → Flash 待定</text><text x="24" y="306" class="sm" text-anchor="start" >注：35B-A3B 是 Qwen4 首个开源权重，不等于 Flash 档；四档线路图来自 09-22 云栖大会。</text><rect x="747.2" y="300.0" width="240.8" height="16" rx="8" fill="#F7F7F5" fill-opacity="0.9"/><text x="979.0" y="311.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#3C3C3A">github.com/lifeidle/qwen4-flash-next-forecast</text>
+</svg>
