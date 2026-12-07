@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1000 298" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>本地部署账本</title>
+<desc>本地部署账本 · 上代实测与新一代空白</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.ttl{fill:#3C3C3A;font-size:15px;font-weight:600}
+.txt{fill:#2C2C2A;font-size:11px}
+.sub{fill:#6B6B66;font-size:10px}
+.hd{fill:#FFFFFF;font-size:11px;font-weight:600}
+.sm{fill:#6B6B66;font-size:9px}
+.b{fill:#2C2C2A;font-size:11px;font-weight:600}
+</style>
+<rect width="1000" height="298" fill="#FFFFFF"/>
+<text x="24" y="26" class="ttl">本地部署账本</text>
+<rect x="286" y="44" width="14" height="14" rx="3" fill="#534AB7"/><text x="306" y="56" class="sub" text-anchor="start" >显存常驻（专家）</text><rect x="446" y="44" width="14" height="14" rx="3" fill="#378ADD"/><text x="466" y="56" class="sub" text-anchor="start" >锁页内存（走 PCIe）</text><text x="24" y="94" class="b" text-anchor="start" >UD-IQ1_S</text><text x="24" y="112" class="sub" text-anchor="start" >65.6 GiB 文件</text><rect x="286" y="76" width="190.8" height="30" rx="4" fill="#534AB7"/><rect x="476.8" y="76" width="182.39999999999998" height="30" rx="4" fill="#378ADD"/><text x="669.2" y="96" class="txt" text-anchor="start" >15.9 + 15.2 GiB</text><text x="286" y="124" class="sm" text-anchor="start" >热态双路 104.8 tok/s · SSD 专家 0</text><text x="24" y="168" class="b" text-anchor="start" >UD-IQ3_XXS</text><text x="24" y="186" class="sub" text-anchor="start" >81.6 GiB 文件</text><rect x="286" y="150" width="189.60000000000002" height="30" rx="4" fill="#534AB7"/><rect x="475.6" y="150" width="373.20000000000005" height="30" rx="4" fill="#378ADD"/><text x="858.8000000000001" y="170" class="txt" text-anchor="start" >15.8 + 31.1 GiB</text><text x="286" y="198" class="sm" text-anchor="start" >质量 top-1 88.67% · RAM 余量吃紧</text><text x="24" y="242" class="b" text-anchor="start" >Qwen4 Flash</text><text x="24" y="260" class="sub" text-anchor="start" >权重未发布</text><rect x="286" y="224" width="560" height="30" rx="4" fill="#FFFFFF" stroke="#888780" stroke-width="1.2"/><text x="302" y="244" class="txt" text-anchor="start" >参数 / 量化 / n-gram 规模未官宣 —— 待权重发布后填入</text><text x="24" y="282" class="sm" text-anchor="start" >本段为上代 Qwen3.8-Flash-Next 在 RTX 5090 Laptop 24GB + 63.4GB RAM 上的实测值；来源见旧版实测档案。</text></svg>

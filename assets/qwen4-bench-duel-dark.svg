@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1000 338" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>基准对照</title>
+<desc>基准对照 · Flash-Next vs Qwen4-35B-A3B</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.ttl{fill:#F0F6FC;font-size:15px;font-weight:600}
+.txt{fill:#E6EDF3;font-size:11px}
+.sub{fill:#8B949E;font-size:10px}
+.hd{fill:#FFFFFF;font-size:11px;font-weight:600}
+.sm{fill:#8B949E;font-size:9px}
+.b{fill:#E6EDF3;font-size:11px;font-weight:600}
+</style>
+<rect width="1000" height="338" fill="#0D1117"/>
+<text x="24" y="26" class="ttl">基准对照</text>
+<rect x="650" y="15" width="14" height="14" rx="3" fill="#8B949E"/><text x="670" y="27" class="sub" text-anchor="start" >Qwen3.8-Flash-Next（125B / 6B 激活）</text><rect x="650" y="35" width="14" height="14" rx="3" fill="#3FB950"/><text x="670" y="47" class="sub" text-anchor="start" >Qwen4-35B-A3B（35B / 3.8B 激活）</text><text x="24" y="94" class="b" text-anchor="start" >DeepSWE v1.1</text><rect x="250" y="74" width="557.65" height="18" rx="3" fill="#8B949E"/><rect x="250" y="96" width="587.1" height="18" rx="3" fill="#3FB950"/><text x="815.65" y="87" class="txt" text-anchor="start" >58.7</text><text x="845.1" y="109" class="txt" text-anchor="start" >61.8</text><text x="24" y="152" class="b" text-anchor="start" >NL2Repo</text><rect x="250" y="132" width="456.95" height="18" rx="3" fill="#8B949E"/><rect x="250" y="154" width="491.15000000000003" height="18" rx="3" fill="#3FB950"/><text x="714.95" y="145" class="txt" text-anchor="start" >48.1</text><text x="749.1500000000001" y="167" class="txt" text-anchor="start" >51.7</text><text x="24" y="210" class="b" text-anchor="start" >AutomationBench-AA</text><rect x="250" y="190" width="531.05" height="18" rx="3" fill="#8B949E"/><rect x="250" y="212" width="550.05" height="18" rx="3" fill="#3FB950"/><text x="789.05" y="203" class="txt" text-anchor="start" >55.9</text><text x="808.05" y="225" class="txt" text-anchor="start" >57.9</text><text x="24" y="268" class="b" text-anchor="start" >HealthBench Pro</text><rect x="250" y="248" width="330.59999999999997" height="18" rx="3" fill="#8B949E"/><rect x="250" y="270" width="450.3" height="18" rx="3" fill="#3FB950"/><text x="588.5999999999999" y="261" class="txt" text-anchor="start" >34.8</text><text x="708.3" y="283" class="txt" text-anchor="start" >47.4</text><text x="24" y="320" class="sm" text-anchor="start" >厂商公布基准，非本地实测；35B-A3B 在 12 项核心评测中反超 6 项。来源：腾讯新闻 12-04 / Qwen 官方博客。</text></svg>
