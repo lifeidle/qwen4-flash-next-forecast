@@ -97,6 +97,7 @@ Vendor-reported results: 35B-A3B beats the 125B / 6B-active Flash-Next on 6 of 1
 
 ## 📚 Docs
 
+- [Project summary](./archive/docs/project-summary.md) · [AI handoff guide](./archive/docs/ai-handoff.md)
 - [Evidence log](./archive/docs/qwen4-evidence-log.md) · [Spec derivation](./archive/docs/qwen4-spec-expectations.md)
 - [Qwen3.8-Flash-Next benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md) (full original 5090 measurements) · [中文](./archive/docs/qwen3.8-flash-next-benchmark-archive.md)
 - [Full iteration history (Sep–Nov 2026)](./archive/docs/history-legacy.md) · [Raw results](./archive/results/README.md)
