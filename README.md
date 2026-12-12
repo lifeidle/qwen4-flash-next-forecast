@@ -1,7 +1,7 @@
 # Qwen4 Flash / Flash-Next Forecast
 
 > 追踪 **Qwen4 Flash**（Qwen3.8-Flash-Next 的正代后继）的最新公开线索与预期表现 · 权重 / API 上线后切换为实测
-> 当前阶段：**观察期** · 更新：2026-12-07 · [English](./README_EN.md) · [Qwen3.8-Flash-Next 实测档案](./archive/docs/qwen3.8-flash-next-benchmark-archive.md) · [旧版主页](./archive/index.html)
+> 当前阶段：**观察期** · 更新：2026-12-12 · [English](./README_EN.md) · [Qwen3.8-Flash-Next 实测档案](./archive/docs/qwen3.8-flash-next-benchmark-archive.md) · [旧版主页](./archive/index.html)
 
 ---
 
@@ -10,12 +10,14 @@
 ![最新消息网格 · 浅色](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
 ![最新消息网格 · 深色](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
-**当前判断（12-07）**：Qwen4 Flash **已官宣但尚未开放**——没有独立 model ID、权重、价格或参数表。家族已经落地 Max（API）与 35B-A3B（开源权重），Flash 是下一档值得盯的发布窗口。
+**当前判断（12-12）**：Qwen4 Flash **已官宣但尚未开放**——没有独立 model ID、权重、价格或参数表。12-09 Qwen 自家仓泄露未官宣型号 `qwen4-air`（社区猜测可能是 Flash 的内部代号或更低一档，**均无官方依据**）；家族已落地 Max（API）与 35B-A3B（开源权重），Flash 仍是下一档值得盯的发布窗口。
 
 <details><summary>逐条消息与来源链接（点击展开）</summary>
 
 | 时间 | 消息 | 等级 | 来源 |
 |---|---|:---:|---|
+| **12-12** | 百炼模型列表复查：仍无 `qwen4-flash` / `qwen4-air` / `qwen4-27b`；HF @Qwen 亦无对应权重（401 对照测试无信息量） | 🟢 | [Model list](https://www.alibabacloud.com/help/tc/model-studio/vision-model) |
+| **12-09** | QwenLM/open-computer-use PR #9（0.30.0，已合并）出现未官宣型号 `qwen4-air`：OPCBench macOS 57/100 paired、R2 得分 80.47；0.29.0 已用其内测。**是否即 Flash 代号纯属社区推测**，官方无公告 | 🟢 | [PR #9](https://github.com/QwenLM/open-computer-use/pull/9) |
 | **12-07** | 阿里云百炼模型列表仍只有 `qwen4-max` / `qwen4-35b-a3b` / `qwen3.8-flash`，无 `qwen4-flash` | 🟢 | [Model list](https://www.alibabacloud.com/help/tc/model-studio/vision-model) |
 | **12-04** | HF 官博《Welcome Qwen 4》主打端侧，未提 Flash 档规格、日期或 license | 🟢 | [HF Blog](https://huggingface.co/blog/qwen4) |
 | **12-03** | Qwen4-35B-A3B 开源：Apache-2.0 / 1M 上下文 / 256 专家 + MTP，首日框架全适配 | 🟢 | [腾讯新闻](https://news.qq.com/rain/a/20261204A0CG0F00) |
