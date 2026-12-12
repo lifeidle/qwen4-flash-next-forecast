@@ -1,7 +1,7 @@
 # Qwen4 Flash / Flash-Next Forecast
 
 > Tracking public clues and expected specs of **Qwen4 Flash**, the successor to Qwen3.8-Flash-Next · switching to hands-on benchmarks once weights drop
-> Stage: **watching** · Updated 2026-12-07 · [中文版](./README.md) · [Qwen3.8-Flash-Next benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md) · [Legacy homepage](./archive/index.html)
+> Stage: **watching** · Updated 2026-12-12 · [中文版](./README.md) · [Qwen3.8-Flash-Next benchmark archive](./archive/docs/qwen3.8-flash-next-benchmark-archive.en.md) · [Legacy homepage](./archive/index.html)
 
 ---
 
@@ -10,12 +10,14 @@
 ![News grid light](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
 ![News grid dark](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
-**Current assessment (Dec 7)**: Qwen4 Flash is **announced but not available** — no model ID, weights, pricing or spec sheet. The family has already shipped Max (API-only) and 35B-A3B (open weights); Flash is the next release window worth watching.
+**Current assessment (Dec 12)**: Qwen4 Flash is **announced but not available** — no model ID, weights, pricing or spec sheet. On Dec 9 an unannounced model `qwen4-air` surfaced in Qwen's own repo (community speculates it may be Flash's internal codename or a lower tier — **no official basis**); the family has already shipped Max (API-only) and 35B-A3B (open weights), Flash remains the next release window worth watching.
 
 <details><summary>Full news list with source links (click to expand)</summary>
 
 | Time | News | Grade | Source |
 |---|---|:---:|---|
+| **Dec 12** | Model Studio list re-checked: still no `qwen4-flash` / `qwen4-air` / `qwen4-27b`; HF @Qwen has no matching weights either (401 control test is uninformative) | 🟢 | [Model list](https://www.alibabacloud.com/help/tc/model-studio/vision-model) |
+| **Dec 9** | Unannounced model `qwen4-air` appeared in QwenLM/open-computer-use PR #9 (0.30.0, merged): OPCBench macOS 57/100 paired, R2 score 80.47; already used internally since 0.29.0. **Whether it is Flash's codename is community speculation only** — no official announcement | 🟢 | [PR #9](https://github.com/QwenLM/open-computer-use/pull/9) |
 | **Dec 7** | Alibaba Model Studio list still shows only `qwen4-max` / `qwen4-35b-a3b` / `qwen3.8-flash` — no `qwen4-flash` | 🟢 | [Model list](https://www.alibabacloud.com/help/tc/model-studio/vision-model) |
 | **Dec 4** | HF blog "Welcome Qwen 4" focuses on on-device; no Flash specs, date or license | 🟢 | [HF Blog](https://huggingface.co/blog/qwen4) |
 | **Dec 3** | Qwen4-35B-A3B open weights: Apache-2.0 / 1M context / 256 experts + MTP, broad day-one support | 🟢 | [QQ News](https://news.qq.com/rain/a/20261204A0CG0F00) |
