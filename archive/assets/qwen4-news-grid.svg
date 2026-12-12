@@ -1,32 +1,77 @@
-<svg viewBox="0 0 1000 400" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-
-<title>Qwen4 Flash 最新消息</title>
-
-<desc>Qwen4 Flash 最新消息 · 倒序 · 证据分级</desc>
-
-<style>
-
-text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-
-.ttl{fill:#3C3C3A;font-size:15px;font-weight:600}
-
-.txt{fill:#2C2C2A;font-size:11px}
-
-.sub{fill:#6B6B66;font-size:10px}
-
-.hd{fill:#FFFFFF;font-size:11px;font-weight:600}
-
-.sm{fill:#6B6B66;font-size:9px}
-
-.b{fill:#2C2C2A;font-size:11px;font-weight:600}
-
-</style>
-
-<rect width="1000" height="400" fill="#FFFFFF"/>
-
-<text x="24" y="26" class="ttl">Qwen4 Flash 最新消息</text>
-
-<rect x="780" y="15" width="62" height="18" rx="9" fill="#1D9E75"/><text x="811" y="28" class="hd" text-anchor="middle" >一手已核实</text><rect x="846" y="15" width="62" height="18" rx="9" fill="#BA7517"/><text x="877" y="28" class="hd" text-anchor="middle" >社区线索</text><rect x="912" y="15" width="62" height="18" rx="9" fill="#D4537E"/><text x="943" y="28" class="hd" text-anchor="middle" >传闻</text><rect x="24" y="44" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="24" y="44" width="186" height="24" rx="6" fill="#1D9E75"/><text x="34" y="61" class="hd" text-anchor="start" >12-12</text><text x="34" y="92" class="b" text-anchor="start" >复查：仍无 Flash / Air</text><text x="34" y="112" class="sub" text-anchor="start" >百炼列表无 qwen4-flash</text><text x="34" y="129" class="sub" text-anchor="start" >无 qwen4-air / qwen4-27b</text><text x="34" y="146" class="sub" text-anchor="start" >HF @Qwen 亦无权重</text><text x="34" y="192" class="sm" text-anchor="start" >官方复查 · 一手</text><rect x="220" y="44" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="220" y="44" width="186" height="24" rx="6" fill="#1D9E75"/><text x="230" y="61" class="hd" text-anchor="start" >12-09</text><text x="230" y="92" class="b" text-anchor="start" >qwen4-air 泄露</text><text x="230" y="112" class="sub" text-anchor="start" >open-computer-use PR #9</text><text x="230" y="129" class="sub" text-anchor="start" >OPCBench 57/100 · 80.47</text><text x="230" y="146" class="sub" text-anchor="start" >是否 Flash 代号属推测</text><text x="230" y="192" class="sm" text-anchor="start" >GitHub · 一手</text><rect x="416" y="44" width="186" height="160" rx="398" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="416" y="44" width="186" height="24" rx="398" fill="#1D9E75"/><text x="426" y="61" class="hd" text-anchor="start" >12-07</text><text x="426" y="92" class="b" text-anchor="start" >百炼模型列表仍无 Flash</text><text x="426" y="112" class="sub" text-anchor="start" >仅 qwen4-max / 35B-A3B /</text><text x="426" y="129" class="sub" text-anchor="start" >qwen3.8-flash</text><text x="426" y="146" class="sub" text-anchor="start" >独立 model ID 未出现</text><text x="426" y="192" class="sm" text-anchor="start" >官方 Model List · 一手</text><rect x="612" y="44" width="186" height="160" rx="398" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="612" y="44" width="186" height="24" rx="398" fill="#1D9E75"/><text x="622" y="61" class="hd" text-anchor="start" >12-04</text><text x="622" y="92" class="b" text-anchor="start" >HF 官博 Welcome Qwen 4</text><text x="622" y="112" class="sub" text-anchor="start" >主打端侧与开源生态</text><text x="622" y="129" class="sub" text-anchor="start" >未提 Flash 档规格</text><text x="622" y="146" class="sub" text-anchor="start" >未给日期 / license</text><text x="622" y="192" class="sm" text-anchor="start" >HF Blog · 一手</text><rect x="24" y="216" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="24" y="216" width="186" height="24" rx="6" fill="#1D9E75"/><text x="34" y="233" class="hd" text-anchor="start" >11-11</text><text x="34" y="264" class="b" text-anchor="start" >Max 预览上线 Token Plan</text><text x="34" y="284" class="sub" text-anchor="start" >Qwen4 家族首次可用</text><text x="34" y="301" class="sub" text-anchor="start" >Flash 档未列入</text><text x="34" y="364" class="sm" text-anchor="start" >官方 · 一手</text><rect x="220" y="216" width="186" height="160" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/><rect x="220" y="216" width="186" height="24" rx="6" fill="#BA7517"/><text x="230" y="233" class="hd" text-anchor="start" >11-08</text><text x="230" y="264" class="b" text-anchor="start" >Flash-Early 上榜</text><text x="230" y="284" class="sub" text-anchor="start" >GameFeel Bench 49.9 分</text><text x="230" y="301" class="sub" text-anchor="start" >第三方早期测试</text><text x="230" y="318" class="sub" text-anchor="start" >不等于正式版</text><text x="230" y="364" class="sm" text-anchor="start" >DataLearner · 线索</text><rect x="416" y="216" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="416" y="216" width="186" height="24" rx="6" fill="#1D9E75"/><text x="426" y="233" class="hd" text-anchor="start" >10-28</text><text x="426" y="264" class="b" text-anchor="start" >Qwen Code 适配 qwen4</text><text x="426" y="284" class="sub" text-anchor="start" >PR #15762 上下文回退 1M</text><text x="426" y="301" class="sub" text-anchor="start" >作者注明未经端点验证</text><text x="426" y="318" class="sub" text-anchor="start" >仅客户端线索</text><text x="426" y="364" class="sm" text-anchor="start" >GitHub PR · 一手</text><rect x="612" y="216" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="612" y="216" width="186" height="24" rx="6" fill="#1D9E75"/><text x="622" y="233" class="hd" text-anchor="start" >09-22</text><text x="622" y="264" class="b" text-anchor="start" >云栖大会四档公布</text><text x="622" y="284" class="sub" text-anchor="start" >Max / Plus / Flash / 27B</text><text x="622" y="301" class="sub" text-anchor="start" >Qwen4 训练中</text><text x="622" y="318" class="sub" text-anchor="start" >未给参数与日期</text><text x="622" y="364" class="sm" text-anchor="start" >官方 · 一手</text><rect x="808" y="216" width="186" height="160" rx="6" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/><rect x="808" y="216" width="186" height="24" rx="6" fill="#1D9E75"/><text x="818" y="233" class="hd" text-anchor="start" >08-26</text><text x="818" y="264" class="b" text-anchor="start" >Flash-Next 开源</text><text x="818" y="284" class="sub" text-anchor="start" >Qwen4 架构预览版</text><text x="818" y="301" class="sub" text-anchor="start" >125B + 51B n-gram / 6B 激活</text><text x="818" y="318" class="sub" text-anchor="start" >256K → YaRN 1M</text><text x="818" y="364" class="sm" text-anchor="start" >Qwen 官方博客 · 一手</text><text x="24" y="392" class="sm" text-anchor="start" >数据截至 2026-12-12 · 逐条来源见 docs/qwen4-evidence-log.md</text><rect x="747.2" y="380.0" width="240.8" height="16" rx="8" fill="#F7F7F5" fill-opacity="0.9"/><text x="979.0" y="391.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#3C3C3A">github.com/lifeidle/qwen4-flash-next-forecast</text>
-
+<svg viewBox="0 0 1000 470" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Qwen4 Flash 最新消息 · 倒序</title>
+<desc>按时间倒序排列的消息卡片网格，颜色标注证据等级。</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif}</style>
+<rect width="1000" height="452" fill="#FFFFFF"/>
+<text x="24" y="30" font-size="19" font-weight="700" fill="#2C2C2A">Qwen4 Flash 最新消息 · 倒序</text>
+<rect x="700" y="16" width="52" height="22" rx="11" fill="#1D9E75"/>
+<text x="726" y="31" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">一手</text>
+<rect x="760" y="16" width="52" height="22" rx="11" fill="#BA7517"/>
+<text x="786" y="31" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">线索</text>
+<rect x="820" y="16" width="52" height="22" rx="11" fill="#D4537E"/>
+<text x="846" y="31" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">传闻</text>
+<rect x="24" y="42" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="24" y="42" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="36" y="62" font-size="14" font-weight="700" fill="#fff">12-12</text>
+<text x="36" y="91" font-size="15" font-weight="700" fill="#2C2C2A">复查：仍无 Flash / Air</text>
+<text x="36" y="112" font-size="12.5" fill="#56564F">百炼列表无 qwen4-flash</text>
+<text x="36" y="130" font-size="12.5" fill="#56564F">无 qwen4-air / qwen4-27b</text>
+<text x="36" y="149" font-size="11.5" fill="#6B6B66">官方复查 · 一手</text>
+<rect x="350" y="42" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="350" y="42" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="362" y="62" font-size="14" font-weight="700" fill="#fff">12-09</text>
+<text x="362" y="91" font-size="15" font-weight="700" fill="#2C2C2A">qwen4-air 泄露</text>
+<text x="362" y="112" font-size="12.5" fill="#56564F">open-computer-use PR #9</text>
+<text x="362" y="130" font-size="12.5" fill="#56564F">OPCBench 57/100 · 80.47</text>
+<text x="362" y="149" font-size="11.5" fill="#6B6B66">GitHub · 一手</text>
+<rect x="676" y="42" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="676" y="42" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="688" y="62" font-size="14" font-weight="700" fill="#fff">12-07</text>
+<text x="688" y="91" font-size="15" font-weight="700" fill="#2C2C2A">百炼模型列表仍无 Flash</text>
+<text x="688" y="112" font-size="12.5" fill="#56564F">仅 qwen4-max / 35B-A3B /</text>
+<text x="688" y="130" font-size="12.5" fill="#56564F">qwen3.8-flash</text>
+<text x="688" y="149" font-size="11.5" fill="#6B6B66">官方 Model List · 一手</text>
+<rect x="24" y="172" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="24" y="172" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="36" y="192" font-size="14" font-weight="700" fill="#fff">12-04</text>
+<text x="36" y="221" font-size="15" font-weight="700" fill="#2C2C2A">HF 官博 Welcome Qwen 4</text>
+<text x="36" y="242" font-size="12.5" fill="#56564F">主打端侧与开源生态</text>
+<text x="36" y="260" font-size="12.5" fill="#56564F">未提 Flash 档规格</text>
+<text x="36" y="279" font-size="11.5" fill="#6B6B66">HF Blog · 一手</text>
+<rect x="350" y="172" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="350" y="172" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="362" y="192" font-size="14" font-weight="700" fill="#fff">11-11</text>
+<text x="362" y="221" font-size="15" font-weight="700" fill="#2C2C2A">Max 预览上线 Token Plan</text>
+<text x="362" y="242" font-size="12.5" fill="#56564F">Qwen4 家族首次可用</text>
+<text x="362" y="260" font-size="12.5" fill="#56564F">Flash 档未列入</text>
+<text x="362" y="279" font-size="11.5" fill="#6B6B66">官方 · 一手</text>
+<rect x="676" y="172" width="310" height="116" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.6"/>
+<rect x="676" y="172" width="310" height="28" rx="8" fill="#BA7517"/>
+<text x="688" y="192" font-size="14" font-weight="700" fill="#fff">11-08</text>
+<text x="688" y="221" font-size="15" font-weight="700" fill="#2C2C2A">Flash-Early 上榜</text>
+<text x="688" y="242" font-size="12.5" fill="#56564F">GameFeel Bench 49.9 分</text>
+<text x="688" y="260" font-size="12.5" fill="#56564F">第三方早期测试</text>
+<text x="688" y="279" font-size="11.5" fill="#6B6B66">DataLearner · 线索</text>
+<rect x="24" y="302" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="24" y="302" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="36" y="322" font-size="14" font-weight="700" fill="#fff">10-28</text>
+<text x="36" y="351" font-size="15" font-weight="700" fill="#2C2C2A">Qwen Code 适配 qwen4</text>
+<text x="36" y="372" font-size="12.5" fill="#56564F">PR #15762 上下文回退 1M</text>
+<text x="36" y="390" font-size="12.5" fill="#56564F">作者注明未经端点验证</text>
+<text x="36" y="409" font-size="11.5" fill="#6B6B66">GitHub PR · 一手</text>
+<rect x="350" y="302" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="350" y="302" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="362" y="322" font-size="14" font-weight="700" fill="#fff">09-22</text>
+<text x="362" y="351" font-size="15" font-weight="700" fill="#2C2C2A">云栖大会四档公布</text>
+<text x="362" y="372" font-size="12.5" fill="#56564F">Max / Plus / Flash / 27B</text>
+<text x="362" y="390" font-size="12.5" fill="#56564F">Qwen4 训练中</text>
+<text x="362" y="409" font-size="11.5" fill="#6B6B66">官方 · 一手</text>
+<rect x="676" y="302" width="310" height="116" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.6"/>
+<rect x="676" y="302" width="310" height="28" rx="8" fill="#1D9E75"/>
+<text x="688" y="322" font-size="14" font-weight="700" fill="#fff">08-26</text>
+<text x="688" y="351" font-size="15" font-weight="700" fill="#2C2C2A">Flash-Next 开源</text>
+<text x="688" y="372" font-size="12.5" fill="#56564F">Qwen4 架构预览版</text>
+<text x="688" y="390" font-size="12.5" fill="#56564F">125B + 51B n-gram / 6B 激活</text>
+<text x="688" y="409" font-size="11.5" fill="#6B6B66">github.com/lifeidle/qwen4-flash-next-forecast</text>
+<text x="984" y="464" font-size="10" fill="#6B6B66" text-anchor="end">github.com/lifeidle/qwen4-flash-next-forecast</text>
 </svg>
-
